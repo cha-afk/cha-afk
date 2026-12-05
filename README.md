@@ -67,7 +67,7 @@ brew install cha-afk/tap/embercharge
 
 ### `~/projects`
 
-| | |
+| 🎮 game worlds | 🛠️ tools |
 |---|---|
 | 🤠 **[logout_vorp](https://github.com/cha-afk/logout_vorp)** <br> Clean logout flow for VORP-based RedM servers. <br> ![Lua](https://img.shields.io/badge/Lua-0b0a0c?style=flat-square&logo=lua&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/logout_vorp?style=flat-square&color=ff7a1a) | 📧 **[EmailFilter](https://github.com/cha-afk/EmailFilterv0.1)** <br> Filter a mailing list and pull every domain into one file. <br> ![Python](https://img.shields.io/badge/Python-0b0a0c?style=flat-square&logo=python&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/EmailFilterv0.1?style=flat-square&color=ff7a1a) |
 | 🧩 **[2D Maze Generator & Solver](https://github.com/cha-afk/2D-Maze-Generator-Solver)** <br> Generates mazes and finds the way out, in plain C. <br> ![C](https://img.shields.io/badge/C-0b0a0c?style=flat-square&logo=c&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/2D-Maze-Generator-Solver?style=flat-square&color=ff7a1a) | 🪢 **[RedM-Hogtie](https://github.com/cha-afk/RedM-Hogtie)** <br> Hogtie mechanic script for RedM. <br> ![Lua](https://img.shields.io/badge/Lua-0b0a0c?style=flat-square&logo=lua&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/RedM-Hogtie?style=flat-square&color=ff7a1a) |
@@ -77,10 +77,6 @@ brew install cha-afk/tap/embercharge
 <div align="center">
 
 <img width="98%" src="https://streak-stats.demolab.com?user=cha-afk&background=0B0A0C&border=2A2522&stroke=2A2522&ring=FF7A1A&fire=FF7A1A&currStreakNum=F2EDE8&sideNums=F2EDE8&currStreakLabel=FF7A1A&sideLabels=C9C5C0&dates=8A847E" alt="streak" />
-
-<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cha-afk&theme=github_dark" alt="profile summary" />
-
-<img width="98%" src="https://ghchart.rshah.org/ff7a1a/cha-afk" alt="contribution graph" />
 
 </div>
 
