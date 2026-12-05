@@ -49,10 +49,9 @@ brew install cha-afk/tap/embercharge
 </td>
 <td width="38%" align="center">
 
-<a href="https://github.com/cha-afk/Embercharge">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=cha-afk&repo=Embercharge&theme=transparent&title_color=ff7a1a&icon_color=ff7a1a&text_color=c9c5c0&border_color=2a2522&bg_color=0b0a0c" alt="Embercharge" />
-</a>
+<a href="https://github.com/cha-afk/Embercharge"><img src="https://img.shields.io/badge/%E2%86%92%20Embercharge-0b0a0c?style=for-the-badge&logo=github&logoColor=ff7a1a" alt="Embercharge repo" /></a>
 
+<img src="https://img.shields.io/github/last-commit/cha-afk/Embercharge?style=flat-square&color=ff7a1a&label=last%20commit" />
 <img src="https://img.shields.io/badge/macOS-Intel-0b0a0c?style=flat-square&logo=apple&logoColor=white" />
 <img src="https://img.shields.io/badge/SwiftUI-menu%20bar-ff7a1a?style=flat-square&logo=swift&logoColor=white" />
 
@@ -68,23 +67,20 @@ brew install cha-afk/tap/embercharge
 
 ### `~/projects`
 
-<div align="center">
-
-<a href="https://github.com/cha-afk/logout_vorp"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=cha-afk&repo=logout_vorp&title_color=ff7a1a&icon_color=ff7a1a&text_color=c9c5c0&border_color=2a2522&bg_color=0b0a0c" /></a>
-<a href="https://github.com/cha-afk/EmailFilterv0.1"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=cha-afk&repo=EmailFilterv0.1&title_color=ff7a1a&icon_color=ff7a1a&text_color=c9c5c0&border_color=2a2522&bg_color=0b0a0c" /></a>
-<a href="https://github.com/cha-afk/2D-Maze-Generator-Solver"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=cha-afk&repo=2D-Maze-Generator-Solver&title_color=ff7a1a&icon_color=ff7a1a&text_color=c9c5c0&border_color=2a2522&bg_color=0b0a0c" /></a>
-<a href="https://github.com/cha-afk/RedM-Hogtie"><img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=cha-afk&repo=RedM-Hogtie&title_color=ff7a1a&icon_color=ff7a1a&text_color=c9c5c0&border_color=2a2522&bg_color=0b0a0c" /></a>
-
-</div>
+| | |
+|---|---|
+| 🤠 **[logout_vorp](https://github.com/cha-afk/logout_vorp)** <br> Clean logout flow for VORP-based RedM servers. <br> ![Lua](https://img.shields.io/badge/Lua-0b0a0c?style=flat-square&logo=lua&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/logout_vorp?style=flat-square&color=ff7a1a) | 📧 **[EmailFilter](https://github.com/cha-afk/EmailFilterv0.1)** <br> Filter a mailing list and pull every domain into one file. <br> ![Python](https://img.shields.io/badge/Python-0b0a0c?style=flat-square&logo=python&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/EmailFilterv0.1?style=flat-square&color=ff7a1a) |
+| 🧩 **[2D Maze Generator & Solver](https://github.com/cha-afk/2D-Maze-Generator-Solver)** <br> Generates mazes and finds the way out, in plain C. <br> ![C](https://img.shields.io/badge/C-0b0a0c?style=flat-square&logo=c&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/2D-Maze-Generator-Solver?style=flat-square&color=ff7a1a) | 🪢 **[RedM-Hogtie](https://github.com/cha-afk/RedM-Hogtie)** <br> Hogtie mechanic script for RedM. <br> ![Lua](https://img.shields.io/badge/Lua-0b0a0c?style=flat-square&logo=lua&logoColor=ff7a1a) ![stars](https://img.shields.io/github/stars/cha-afk/RedM-Hogtie?style=flat-square&color=ff7a1a) |
 
 ### `~/stats`
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=cha-afk&show_icons=true&include_all_commits=true&title_color=ff7a1a&icon_color=ff7a1a&text_color=c9c5c0&border_color=2a2522&bg_color=0b0a0c" alt="stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=cha-afk&layout=compact&langs_count=6&title_color=ff7a1a&text_color=c9c5c0&border_color=2a2522&bg_color=0b0a0c" alt="top languages" />
+<img width="98%" src="https://streak-stats.demolab.com?user=cha-afk&background=0B0A0C&border=2A2522&stroke=2A2522&ring=FF7A1A&fire=FF7A1A&currStreakNum=F2EDE8&sideNums=F2EDE8&currStreakLabel=FF7A1A&sideLabels=C9C5C0&dates=8A847E" alt="streak" />
 
-<img width="98%" src="https://github-readme-activity-graph.vercel.app/graph?username=cha-afk&bg_color=0b0a0c&color=c9c5c0&line=ff7a1a&point=ffb070&area=true&area_color=ff7a1a&hide_border=true&custom_title=commits%20%2F%2F%20last%2031%20days" alt="activity graph" />
+<img width="98%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=cha-afk&theme=github_dark" alt="profile summary" />
+
+<img width="98%" src="https://ghchart.rshah.org/ff7a1a/cha-afk" alt="contribution graph" />
 
 </div>
 
