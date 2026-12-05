@@ -85,7 +85,7 @@ brew install cha-afk/tap/embercharge
 
 ### `~/ventures`
 
-| | |
+| venture | what |
 |---|---|
 | ⚡ **[SNVKY](https://snvky.com)** | AI design studio for printed merch · *now* |
 | 🥊 **4thRound Agency** | *previous venture* |
