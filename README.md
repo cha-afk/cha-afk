@@ -22,8 +22,8 @@
 struct Nayfer {
     let base      = "127.0.0.1"          // everything stays local
     let motto     = "Business is business."
-    let building  = ["SNVKY", "Embercharge"]
-    let shipped   = ["4thRound Agency", "0xSolutions"]
+    let building  = ["SNVKY", "Embercharge", "0x Solutions"]
+    let shipped   = ["Real Estate CRM", "StateX", "N-Host.net", "4thRound Agency"]
     let playing   = ["RedM / RDR3 scripting", "low-level C"]
     let since     = 2020
 }
@@ -58,20 +58,23 @@ Turn the idea in your head into something you can hold. Describe a design in one
 <tr>
 <td width="62%">
 
-**[Embercharge](https://github.com/cha-afk/Embercharge)** — a menu bar battery app for Intel MacBooks.
+**[Embercharge 2.7](https://github.com/cha-afk/Embercharge)** — a free, open-source menu bar battery app for Intel MacBooks.
 
-- ⚡ **Charge limit** — stop at 80% and keep the cell healthy
-- 🕒 **Day dial** — see your battery's whole day at a glance
-- 🌙 **Sleep drain** — find out what eats power while the lid is shut
-- 🩺 **Battery health** — cycles, capacity, wear
-- 🔒 **Everything stays on your Mac** — no account, no cloud, no tracking
+- ⚡ **Charge limit** — 50 to 100%, heat pause, and "ready by" for a full charge before you leave
+- 🕒 **Day dial** — your battery's whole day on one 24-hour dial
+- 🔮 **Coming up** — when it reaches your limit, when it runs out
+- 🌙 **Where it went** — which apps used the most, and what kept the Mac awake at night
+- 🩺 **Battery health** — months of history, every cell, and a one-page PDF report
+- 🔒 **Stays on your Mac** — no account, no tracking
 
 ```bash
-brew install cha-afk/tap/embercharge
+brew install --cask cha-afk/tap/embercharge
 ```
 
 </td>
 <td width="38%" align="center">
+
+<a href="https://github.com/cha-afk/Embercharge"><img src="./assets/embercharge.jpg" alt="Embercharge 2.7" width="100%" /></a>
 
 <a href="https://github.com/cha-afk/Embercharge"><img src="https://img.shields.io/badge/%E2%86%92%20Embercharge-0b0a0c?style=for-the-badge&logo=github&logoColor=4cff4c" alt="Embercharge repo" /></a>
 
@@ -83,18 +86,46 @@ brew install cha-afk/tap/embercharge
 </tr>
 </table>
 
+### `~/client-work`
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="./assets/crm.jpg" alt="Real Estate CRM" width="100%" />
+
+**Real Estate CRM** · 2025<br />
+A CRM built from scratch for real estate teams: live KPIs, linked properties and clients, roles and permissions. Tested with Pest and Vitest.
+
+![Laravel](https://img.shields.io/badge/Laravel-0b0a0c?style=flat-square&logo=laravel&logoColor=4cff4c) ![React](https://img.shields.io/badge/React-0b0a0c?style=flat-square&logo=react&logoColor=4cff4c) ![private](https://img.shields.io/badge/source-private-0b0a0c?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://statex-rks.com"><img src="./assets/statex.jpg" alt="StateX Real Estate" width="100%" /></a>
+
+**[StateX Real Estate](https://statex-rks.com)** · 2023<br />
+A multilingual property platform for Kosovo: listings with filters, quote requests and a role-based admin dashboard. Live on its own VPS.
+
+![Laravel](https://img.shields.io/badge/Laravel-0b0a0c?style=flat-square&logo=laravel&logoColor=4cff4c) ![MySQL](https://img.shields.io/badge/MySQL-0b0a0c?style=flat-square&logo=mysql&logoColor=4cff4c) ![live](https://img.shields.io/badge/live-statex--rks.com-4cff4c?style=flat-square)
+
+</td>
+</tr>
+</table>
+
 ### `~/ventures`
 
 | venture | what |
 |---|---|
 | ⚡ **[SNVKY](https://snvky.com)** | AI design studio for printed merch · *now* |
+| 🧬 **0x Solutions** | Custom software for businesses, from the database up · *now* |
+| 🖥️ **N-Host.net** | VPS, RDP and storage hosting on my own Linux servers · *2022* |
 | 🥊 **4thRound Agency** | *previous venture* |
-| 🧬 **0xSolutions** | *previous venture* |
 
 ### `~/stack`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=swift,c,lua,python,js,ts,react,ruby,git,apple&theme=dark" alt="stack" />
+  <img src="https://skillicons.dev/icons?i=swift,laravel,php,react,ts,mysql,python,c,lua,linux,nginx,git&theme=dark" alt="stack" />
 </p>
 
 ### `~/projects`
