@@ -22,8 +22,8 @@
 struct Nayfer {
     let base      = "127.0.0.1"          // everything stays local
     let motto     = "Business is business."
-    let building  = ["SNVKY", "Embercharge", "0x Solutions"]
-    let shipped   = ["Real Estate CRM", "StateX", "N-Host.net", "4thRound Agency"]
+    let building  = ["SNVKY", "Embercharge"]
+    let shipped   = ["0x Solutions", "Real Estate CRM", "StateX", "N-Host.net", "4thRound Agency"]
     let playing   = ["RedM / RDR3 scripting", "low-level C"]
     let since     = 2020
 }
@@ -118,7 +118,7 @@ A multilingual property platform for Kosovo: listings with filters, quote reques
 | venture | what |
 |---|---|
 | ⚡ **[SNVKY](https://snvky.com)** | AI design studio for printed merch · *now* |
-| 🧬 **0x Solutions** | Custom software for businesses, from the database up · *now* |
+| 🧬 **0x Solutions** | Custom software for businesses, from the database up · *2025–2026* |
 | 🖥️ **N-Host.net** | VPS, RDP and storage hosting on my own Linux servers · *2022* |
 | 🥊 **4thRound Agency** | *previous venture* |
 
