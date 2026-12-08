@@ -29,99 +29,42 @@ struct Nayfer {
 }
 ```
 
-### `~/now` 🔥
+### `~/built`
 
 <table>
 <tr>
-<td width="55%">
+<td width="50%" valign="top">
 
-**[SNVKY](https://github.com/cha-afk/snvky)** · <a href="https://snvky.com">snvky.com</a>
+<a href="https://snvky.com"><img src="./assets/snvky.jpg" alt="SNVKY" width="100%" /></a>
 
-Turn the idea in your head into something you can hold. Describe a design in one sentence, the AI draws it, you see it on a real hoodie, tee, tote or mug, and it's printed on demand and shipped to your door.
+**[SNVKY](https://snvky.com)** · now<br />
+An AI design studio for printed merch: describe a design in one sentence, see it on a real hoodie, tee or mug, and get it printed on demand and shipped.
 
-<a href="https://snvky.com"><img src="https://img.shields.io/badge/live-snvky.com-7c3aed?style=for-the-badge" /></a>
-<a href="https://github.com/cha-afk/snvky"><img src="https://img.shields.io/badge/preview-repo-0b0a0c?style=for-the-badge&logo=github&logoColor=4cff4c" /></a>
-<img src="https://img.shields.io/badge/source-private-0b0a0c?style=for-the-badge" />
-
-</td>
-<td width="45%">
-
-<a href="https://snvky.com"><img src="https://raw.githubusercontent.com/cha-afk/snvky/main/assets/hero.jpg" alt="SNVKY studio" width="100%" /></a>
+![AI design](https://img.shields.io/badge/AI%20design-0b0a0c?style=flat-square) ![print on demand](https://img.shields.io/badge/print%20on%20demand-0b0a0c?style=flat-square) ![live](https://img.shields.io/badge/live-snvky.com-7c3aed?style=flat-square)
 
 </td>
-</tr>
-</table>
-
-### `~/also-building`
-
-<table>
-<tr>
-<td width="62%">
-
-**[Embercharge 2.7](https://github.com/cha-afk/Embercharge)** — a free, open-source menu bar battery app for Intel MacBooks.
-
-- ⚡ **Charge limit** — 50 to 100%, heat pause, and "ready by" for a full charge before you leave
-- 🕒 **Day dial** — your battery's whole day on one 24-hour dial
-- 🔮 **Coming up** — when it reaches your limit, when it runs out
-- 🌙 **Where it went** — which apps used the most, and what kept the Mac awake at night
-- 🩺 **Battery health** — months of history, every cell, and a one-page PDF report
-- 🔒 **Stays on your Mac** — no account, no tracking
-
-```bash
-brew install --cask cha-afk/tap/embercharge
-```
-
-</td>
-<td width="38%" align="center">
-
-<a href="https://github.com/cha-afk/Embercharge"><img src="./assets/embercharge.jpg" alt="Embercharge 2.7" width="100%" /></a>
-
-<a href="https://github.com/cha-afk/Embercharge"><img src="https://img.shields.io/badge/%E2%86%92%20Embercharge-0b0a0c?style=for-the-badge&logo=github&logoColor=4cff4c" alt="Embercharge repo" /></a>
-
-<img src="https://img.shields.io/github/last-commit/cha-afk/Embercharge?style=flat-square&color=4cff4c&label=last%20commit" />
-<img src="https://img.shields.io/badge/macOS-Intel-0b0a0c?style=flat-square&logo=apple&logoColor=white" />
-<img src="https://img.shields.io/badge/SwiftUI-menu%20bar-4cff4c?style=flat-square&logo=swift&logoColor=black" />
-
-</td>
-</tr>
-</table>
-
-<table>
-<tr>
-<td width="38%" align="center">
+<td width="50%" valign="top">
 
 <a href="https://github.com/cha-afk/NayferSender"><img src="./assets/nayfersender.jpg" alt="NayferSender" width="100%" /></a>
 
-<a href="https://github.com/cha-afk/NayferSender"><img src="https://img.shields.io/badge/%E2%86%92%20NayferSender-0b0a0c?style=for-the-badge&logo=github&logoColor=4cff4c" alt="NayferSender repo" /></a>
+**[NayferSender](https://github.com/cha-afk/NayferSender)** · 2026<br />
+A free, open-source bulk email sender: SMTP rotation with health checks, live campaign tracking, spintax and templates. Everything stays on your machine.
 
-<img src="https://img.shields.io/github/last-commit/cha-afk/NayferSender?style=flat-square&color=4cff4c&label=last%20commit" />
-<img src="https://img.shields.io/badge/Python-Flask-0b0a0c?style=flat-square&logo=python&logoColor=4cff4c" />
-<img src="https://img.shields.io/badge/license-MIT-4cff4c?style=flat-square" />
-
-</td>
-<td width="62%">
-
-**[NayferSender](https://github.com/cha-afk/NayferSender)** — a free, open-source bulk email sender with built-in SMTP management.
-
-- 🔁 **SMTP rotation** — round-robin or random across all your servers, with health checks
-- 📈 **Live campaigns** — progress bar, sent/failed counts and a streaming log
-- ✅ **10/10 spam score** — encoding rotation, spintax and proper headers out of the box
-- 🧩 **Templates & spintax** — `{Hello|Hi|Hey}` and several letters per campaign
-- ⏯️ **Resume & throttling** — pick up where you left off, rate-limit per domain
-- 🔒 **Stays on your machine** — credentials never leave 127.0.0.1
-
-```bash
-git clone https://github.com/cha-afk/NayferSender && cd NayferSender && python start.py
-```
+![Python](https://img.shields.io/badge/Python-0b0a0c?style=flat-square&logo=python&logoColor=4cff4c) ![Flask](https://img.shields.io/badge/Flask-0b0a0c?style=flat-square&logo=flask&logoColor=4cff4c) ![stars](https://img.shields.io/github/stars/cha-afk/NayferSender?style=flat-square&color=4cff4c)
 
 </td>
 </tr>
-</table>
-
-### `~/client-work`
-
-<table>
 <tr>
+<td width="50%" valign="top">
+
+<a href="https://github.com/cha-afk/Embercharge"><img src="./assets/embercharge.jpg" alt="Embercharge" width="100%" /></a>
+
+**[Embercharge](https://github.com/cha-afk/Embercharge)** · 2026<br />
+A free, open-source menu bar battery app for Intel MacBooks: charge limit, a 24-hour day dial, sleep drain and battery health. No account, no tracking.
+
+![Swift](https://img.shields.io/badge/Swift-0b0a0c?style=flat-square&logo=swift&logoColor=4cff4c) ![macOS](https://img.shields.io/badge/macOS-0b0a0c?style=flat-square&logo=apple&logoColor=white) ![brew](https://img.shields.io/badge/brew-cha--afk%2Ftap%2Fembercharge-4cff4c?style=flat-square)
+
+</td>
 <td width="50%" valign="top">
 
 <img src="./assets/crm.jpg" alt="Real Estate CRM" width="100%" />
@@ -132,6 +75,8 @@ A CRM built from scratch for real estate teams: live KPIs, linked properties and
 ![Laravel](https://img.shields.io/badge/Laravel-0b0a0c?style=flat-square&logo=laravel&logoColor=4cff4c) ![React](https://img.shields.io/badge/React-0b0a0c?style=flat-square&logo=react&logoColor=4cff4c) ![private](https://img.shields.io/badge/source-private-0b0a0c?style=flat-square)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://statex-rks.com"><img src="./assets/statex.jpg" alt="StateX Real Estate" width="100%" /></a>
@@ -140,6 +85,13 @@ A CRM built from scratch for real estate teams: live KPIs, linked properties and
 A multilingual property platform for Kosovo: listings with filters, quote requests and a role-based admin dashboard. Live on its own VPS.
 
 ![Laravel](https://img.shields.io/badge/Laravel-0b0a0c?style=flat-square&logo=laravel&logoColor=4cff4c) ![MySQL](https://img.shields.io/badge/MySQL-0b0a0c?style=flat-square&logo=mysql&logoColor=4cff4c) ![live](https://img.shields.io/badge/live-statex--rks.com-4cff4c?style=flat-square)
+
+</td>
+<td width="50%" valign="middle" align="center">
+
+<a href="https://github.com/cha-afk?tab=repositories"><img src="https://img.shields.io/badge/%E2%86%92%20more%20on%20github-0b0a0c?style=for-the-badge&logo=github&logoColor=4cff4c" alt="more repos" /></a>
+
+<sub>more shipping soon</sub>
 
 </td>
 </tr>
