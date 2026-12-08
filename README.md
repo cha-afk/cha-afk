@@ -22,7 +22,7 @@
 struct Nayfer {
     let base      = "127.0.0.1"          // everything stays local
     let motto     = "Business is business."
-    let building  = ["SNVKY", "Embercharge"]
+    let building  = ["SNVKY", "Embercharge", "NayferSender"]
     let shipped   = ["0x Solutions", "Real Estate CRM", "StateX", "N-Host.net", "4thRound Agency"]
     let playing   = ["RedM / RDR3 scripting", "low-level C"]
     let since     = 2020
@@ -81,6 +81,38 @@ brew install --cask cha-afk/tap/embercharge
 <img src="https://img.shields.io/github/last-commit/cha-afk/Embercharge?style=flat-square&color=4cff4c&label=last%20commit" />
 <img src="https://img.shields.io/badge/macOS-Intel-0b0a0c?style=flat-square&logo=apple&logoColor=white" />
 <img src="https://img.shields.io/badge/SwiftUI-menu%20bar-4cff4c?style=flat-square&logo=swift&logoColor=black" />
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="38%" align="center">
+
+<a href="https://github.com/cha-afk/NayferSender"><img src="./assets/nayfersender.jpg" alt="NayferSender" width="100%" /></a>
+
+<a href="https://github.com/cha-afk/NayferSender"><img src="https://img.shields.io/badge/%E2%86%92%20NayferSender-0b0a0c?style=for-the-badge&logo=github&logoColor=4cff4c" alt="NayferSender repo" /></a>
+
+<img src="https://img.shields.io/github/last-commit/cha-afk/NayferSender?style=flat-square&color=4cff4c&label=last%20commit" />
+<img src="https://img.shields.io/badge/Python-Flask-0b0a0c?style=flat-square&logo=python&logoColor=4cff4c" />
+<img src="https://img.shields.io/badge/license-MIT-4cff4c?style=flat-square" />
+
+</td>
+<td width="62%">
+
+**[NayferSender](https://github.com/cha-afk/NayferSender)** — a free, open-source bulk email sender with built-in SMTP management.
+
+- 🔁 **SMTP rotation** — round-robin or random across all your servers, with health checks
+- 📈 **Live campaigns** — progress bar, sent/failed counts and a streaming log
+- ✅ **10/10 spam score** — encoding rotation, spintax and proper headers out of the box
+- 🧩 **Templates & spintax** — `{Hello|Hi|Hey}` and several letters per campaign
+- ⏯️ **Resume & throttling** — pick up where you left off, rate-limit per domain
+- 🔒 **Stays on your machine** — credentials never leave 127.0.0.1
+
+```bash
+git clone https://github.com/cha-afk/NayferSender && cd NayferSender && python start.py
+```
 
 </td>
 </tr>
