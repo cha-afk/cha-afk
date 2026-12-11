@@ -22,7 +22,7 @@
 struct Nayfer {
     let base      = "127.0.0.1"          // everything stays local
     let motto     = "Business is business."
-    let building  = ["SNVKY", "Embercharge", "NayferSender"]
+    let building  = ["SNVKY", "Embercharge", "HostDeck", "NayferSender"]
     let shipped   = ["0x Solutions", "Real Estate CRM", "StateX", "N-Host.net", "4thRound Agency"]
     let playing   = ["RedM / RDR3 scripting", "low-level C"]
     let since     = 2020
@@ -67,6 +67,18 @@ A free, open-source menu bar battery app for Intel MacBooks: charge limit, a 24-
 </td>
 <td width="50%" valign="top">
 
+<a href="https://github.com/cha-afk/HostDeck"><img src="./assets/hostdeck.jpg" alt="HostDeck" width="100%" /></a>
+
+**[HostDeck](https://github.com/cha-afk/HostDeck)** · 2026<br />
+A free, open-source Mac app for SSH, SFTP, Remote Desktop and VNC: save a server once with every user you log in with, then open them all with one click.
+
+![Swift](https://img.shields.io/badge/Swift-0b0a0c?style=flat-square&logo=swift&logoColor=4cff4c) ![macOS](https://img.shields.io/badge/macOS-0b0a0c?style=flat-square&logo=apple&logoColor=white) ![release](https://img.shields.io/github/v/release/cha-afk/HostDeck?style=flat-square&color=4cff4c&label=release)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <img src="./assets/crm.jpg" alt="Real Estate CRM" width="100%" />
 
 **Real Estate CRM** · 2025<br />
@@ -75,8 +87,6 @@ A CRM built from scratch for real estate teams: live KPIs, linked properties and
 ![Laravel](https://img.shields.io/badge/Laravel-0b0a0c?style=flat-square&logo=laravel&logoColor=4cff4c) ![React](https://img.shields.io/badge/React-0b0a0c?style=flat-square&logo=react&logoColor=4cff4c) ![private](https://img.shields.io/badge/source-private-0b0a0c?style=flat-square)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://statex-rks.com"><img src="./assets/statex.jpg" alt="StateX Real Estate" width="100%" /></a>
@@ -87,7 +97,9 @@ A multilingual property platform for Kosovo: listings with filters, quote reques
 ![Laravel](https://img.shields.io/badge/Laravel-0b0a0c?style=flat-square&logo=laravel&logoColor=4cff4c) ![MySQL](https://img.shields.io/badge/MySQL-0b0a0c?style=flat-square&logo=mysql&logoColor=4cff4c) ![live](https://img.shields.io/badge/live-statex--rks.com-4cff4c?style=flat-square)
 
 </td>
-<td width="50%" valign="middle" align="center">
+</tr>
+<tr>
+<td colspan="2" valign="middle" align="center">
 
 <a href="https://github.com/cha-afk?tab=repositories"><img src="https://img.shields.io/badge/%E2%86%92%20more%20on%20github-0b0a0c?style=for-the-badge&logo=github&logoColor=4cff4c" alt="more repos" /></a>
 
